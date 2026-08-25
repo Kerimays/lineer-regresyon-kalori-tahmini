@@ -4,7 +4,7 @@ Lineer Regresyon Kullanarak Sporcu Kalori Yakım Tahmini
 Proje Kodlarına Erişim:
 Proje kapsamında geliştirilen tüm kaynak kodlara aşağıdaki GitHub bağlantısı üzerinden erişilebilir:
 
-https://github.com/kerimays/lineer-regresyon-kalori-tahmini
+https://github.com/kerimays/Calorie-Prediction-Linear-Regression
 
 Gereksinimler:
 - Python 3.9 veya üzeri
