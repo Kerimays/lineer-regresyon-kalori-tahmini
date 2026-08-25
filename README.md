@@ -1,12 +1,13 @@
-# Lineer Regresyon ile Sporcu Kalori Yakım Tahmini
+# Calorie Prediction with Linear Regression
 
-Bu proje, bireylerin fiziksel aktivitelerine ve kişisel verilerine (yaş, cinsiyet, süre, ortalama nabız vb.) dayanarak yaktıkları kalori miktarını makine öğrenmesi algoritmaları ile tahmin eden bir veri analizi ve regresyon çalışmasıdır.
+A machine learning project that estimates an athlete's burned calories based on activity data, using a Linear Regression model.
 
-## 🚀 Proje Özet & Özellikler
-* **Veri Ön İşleme:** Eksik/aykırı değerlerin temizlenmesi ve değişkenlerin modele uygun hale getirilmesi.
-* **Model Eğitimi:** Makine öğrenmesi kütüphaneleri (Scikit-Learn / Python) kullanılarak Lineer Regresyon modelinin eğitilmesi.
-* **Performans Değerlendirmesi:** Tahmin başarısının R² ve RMSE gibi regresyon metrikleri ile analizi.
+## 🚀 Overview
 
-## 🛠 Kullanılan Teknolojiler
-* **Dil:** Python
-* **Kütüphaneler:** Pandas, NumPy, Scikit-Learn, Matplotlib / Seaborn
+- Built a regression model in Python to predict calorie expenditure from exercise-related input features.
+- Focused on data preprocessing and model evaluation to achieve reliable predictions.
+
+## 🛠️ Technologies Used
+
+- **Language:** Python
+- **Libraries:** scikit-learn, pandas, numpy, matplotlib
